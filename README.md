@@ -1,72 +1,81 @@
-# 🛒 Walmart Sales Dashboard (Power BI)
+# Walmart Weekly Sales Performance Dashboard
 
-## 📌 Project Overview
-This project presents an interactive *Power BI dashboard* built on Walmart sales data to analyze sales performance across stores and departments.  
-The dashboard helps stakeholders quickly understand trends, top-performing areas, and overall business performance.
+## Project Overview
 
----
-
-## 🎯 Business Objective
-Retail managers need quick, visual insights to:
-- Track overall sales performance
-- Identify top-performing departments
-- Analyze sales trends over time
-- Support data-driven business decisions
-
-This dashboard is designed for *business users and leadership teams*.
+This project analyzes Walmart weekly sales data from 2010–2012 using Power BI.
+The dashboard provides insights into sales trends, store performance, and top-performing departments to support business decision-making.
 
 ---
 
-## 📊 Key KPIs
-- Total Sales
-- Average Weekly Sales
-- Number of Stores
-- Top 10 Departments by Sales
+## Dashboard Objectives
+
+* Analyze weekly sales trends over time
+* Compare revenue contribution by store type
+* Identify top revenue-generating departments
+* Track key business KPIs
+* Build an interactive and visually clean reporting dashboard
 
 ---
 
-## 📈 Dashboard Visuals
-- *Line Chart* – Sales trend over time  
-- *Column Chart* – Store-wise sales comparison  
-- *Bar Chart* – Top 10 departments by total sales  
-- *KPI Cards* – High-level business metrics  
+## Tools & Technologies Used
 
-All visuals are designed with clarity, consistency, and usability in mind.
-
----
-
-## 🧠 Key Insights
-- Sales show clear trends over time
-- A small number of departments contribute the majority of revenue
-- Certain stores consistently outperform others
-- Dashboard enables quick comparison and decision-making
+* Power BI
+* Microsoft Excel / CSV Dataset
+* Data Cleaning & Transformation
+* Data Visualization
 
 ---
 
-## 🛠️ Tools & Technologies
-- *Power BI*
-- DAX (for calculated measures)
-- Data Cleaning & Modeling
-- Data Visualization Best Practices
+## Key KPIs
+
+* Total Sales
+* Average Weekly Sales
+* Store Count
+* Department Count
 
 ---
 
-## 🚀 How to Use the Dashboard
-1. Download the .pbix file
-2. Open it using *Power BI Desktop*
-3. Interact with filters and visuals to explore insights
+## Dashboard Features
+
+* Interactive slicers for filtering departments and year
+* Weekly sales trend analysis
+* Revenue contribution by store type
+* Top-performing departments visualization
+* Business insight section for decision-making
+* Clean and professional dashboard layout
 
 ---
 
+## Key Insights
 
-## 🧩 Key Learnings
-- Designing dashboards with business users in mind
-- Choosing the right visual for the right metric
-- Using DAX to create meaningful KPIs
-- Importance of layout, color consistency, and sorting
+* Store Type A contributes the highest revenue
+* Department 92 leads in sales performance
+* Revenue is concentrated among a few top-performing departments
 
 ---
 
-## 👤 Author
-*Vidit Kajvilkar*  
-Aspiring Data Analyst | Power BI & Data Visualization
+## Dataset Information
+
+The dataset contains Walmart weekly sales data including:
+
+* Weekly Sales
+* Store Type
+* Department
+* Store Information
+* Date-based sales records
+
+---
+
+## Future Improvements
+
+* Add advanced DAX measures
+* Include forecasting visuals
+* Add profit and margin analysis
+* Create drill-through pages for detailed analysis
+
+---
+
+## Author
+
+Vidit Kajvilkar
+Aspiring Data Analyst
